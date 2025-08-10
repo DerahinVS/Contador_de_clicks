@@ -1,0 +1,62 @@
+.home {
+  margin: 0rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+.home h1 {
+    user-select: none;
+    font-size: 2.5rem;
+}
+
+.contenedor_record {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    width: 100vh;
+}
+
+.contenedor_record h1 {
+    color: white;
+    font-size: 4.375rem;
+    user-select: none;
+}
+
+.contenedor_click {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 50%;
+  border: 0.343rem solid black;
+  border-radius: 3.125rem;
+  text-align: center;
+  cursor: pointer;
+  
+  background: transparent;
+  box-shadow: 0 1.563rem 42.813rem rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(0.313rem);
+}
+
+.contenedor_click h1 {
+  user-select: none;
+  font-size: 15.625rem;
+  color: white;
+}
+
+.home button {
+    width: 15.625rem;
+    height: 7.813rem;
+    margin: 3.125rem;
+    font-size: 3.125rem;
+    border-radius: 1.25rem;
+    border: 0.343rem solid black;
+    background-color: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    user-select: none;
+    color: white;
+}
